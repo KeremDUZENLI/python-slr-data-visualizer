@@ -2,7 +2,7 @@ import os
 import subprocess
 
 
-package_name = "xamples"
+package_name = "xamples_r1"
 files = os.listdir(package_name)
 
 for filename in files:

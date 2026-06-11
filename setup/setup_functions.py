@@ -780,6 +780,7 @@ def pie_nested(
     labels_color_outer: str,
     labels_hide_percent: int = 1,
     pie_borders: bool = False,
+    slice_order: Optional[List[str]] = None,
     labels_spec: Optional[Dict[str, Any]] = None,
     save_name: Optional[str] = None,
 ):
@@ -829,7 +830,12 @@ def pie_nested(
         outer_labels,
         outer_labels_count,
         _,
-    ) = calculate_labels_nested(x_values, y_values, z_values)
+    ) = calculate_labels_nested(
+        x_values, 
+        y_values, 
+        z_values,
+        slice_order=slice_order
+    )
 
     inner_labels_display = hide_text_keep_slice(
         all_labels=inner_labels,

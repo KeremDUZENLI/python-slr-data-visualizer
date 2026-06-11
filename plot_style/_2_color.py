@@ -1,3 +1,4 @@
+import numpy as np
 import matplotlib.colors as mcolors
 
 DEFAULT_COLOR = "#cccccc"
@@ -78,6 +79,11 @@ def color_heatmap(ax, matrix, cmap, border=False):
             spine.set_visible(True)
             spine.set_color(BORDER_COLOR)
             spine.set_linewidth(BORDER_WIDTH)
+
+        ax.set_xticks(np.arange(matrix.shape[1] + 1) - 0.5, minor=True)
+        ax.set_yticks(np.arange(matrix.shape[0] + 1) - 0.5, minor=True)
+        ax.grid(which="minor", color=BORDER_COLOR, linestyle="-", linewidth=BORDER_WIDTH)
+        ax.tick_params(which="minor", bottom=False, left=False)
     else:
         for spine in ax.spines.values():
             spine.set_visible(False)

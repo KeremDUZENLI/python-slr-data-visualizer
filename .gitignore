@@ -163,6 +163,8 @@ __marimo__/
 
 # Others
 data/dataset_new.csv
+data/dataset_r1.csv
 figure/*
 export
 xamples_new
+xamples_r1

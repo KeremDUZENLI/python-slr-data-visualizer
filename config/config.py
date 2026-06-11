@@ -104,6 +104,44 @@ COLORS = {
         "rarely": "#F57C00",
         "never": "#D32F2F",
     },
+    "skill_domain": {
+        "Intrapersonal": "#1976D2",
+        "Cognitive": "#388E3C",
+        "Psychomotor": "#F57C00",
+    },
+    "specific_skill": {
+        # Intrapersonal Sub-skills (Blue Base)
+        "Decision-making": "#1976D2CC",
+        "Self-awareness": "#1976D299",
+        "Spatial awareness": "#1976D266",
+        # Cognitive Sub-skills (Green Base)
+        "Problem-solving": "#388E3CCC",
+        "Critical thinking": "#388E3C99",
+        "Managerial skills": "#388E3C66",
+        "Creativity": "#388E3C33",
+    },
+    "industry_context": {
+        "Warehouse": "#D32F2F",
+        "Intralogistics": "#C2185B",
+        "Education": "#1976D2",
+        "Healthcare": "#388E3C",
+        "Construction": "#F57C00",
+        "Chemical": "#673AB7",
+        "Industrial": "#455A64",
+        "Manufacturing": "#0097A7",
+        "General": "#B0BEC5",
+    },
+    "learning_theory": {
+        "Interest Theory": "#D32F2F",
+        "SDT": "#388E3C",
+        "EVT": "#1976D2",
+    },
+    "kirkpatrick_level": {
+        "Level 1": "#1976D2",
+        "Level 2": "#388E3C",
+        "Level 3": "#F57C00",
+        "Level 4": "#D32F2F",
+    },
 }
 
 

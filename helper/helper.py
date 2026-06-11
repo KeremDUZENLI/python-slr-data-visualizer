@@ -74,7 +74,7 @@ def hide_text_keep_slice_fmt(
     return labels_display
 
 
-def calculate_labels_nested(x_values, y_values, z_values):
+def calculate_labels_nested(x_values, y_values, z_values, slice_order=None):
     tree = {}
 
     for parent, value, child in zip(x_values, y_values, z_values):
@@ -82,11 +82,24 @@ def calculate_labels_nested(x_values, y_values, z_values):
             tree[parent] = []
         tree[parent].append((child, value))
 
-    sorted_parents = sorted(
-        tree.keys(),
-        key=lambda p: sum(item[1] for item in tree[p]),
-        reverse=True,
-    )
+    if slice_order:
+        for parent in tree:
+            tree[parent].sort(
+                key=lambda x: slice_order.index(x[0]) if x[0] in slice_order else 999
+            )
+
+        sorted_parents = sorted(
+            tree.keys(),
+            key=lambda p: min([slice_order.index(c[0]) for c in tree[p] if c[0] in slice_order] + [999])
+        )
+    else:
+        for parent in tree:
+            tree[parent].sort(key=lambda x: x[1], reverse=True)
+        sorted_parents = sorted(
+            tree.keys(),
+            key=lambda p: sum(item[1] for item in tree[p]),
+            reverse=True,
+        )
 
     inner_labels = []
     inner_labels_count = []
@@ -96,10 +109,9 @@ def calculate_labels_nested(x_values, y_values, z_values):
 
     for parent in sorted_parents:
         child_list = tree[parent]
-        sorted_children = sorted(child_list, key=lambda x: x[1], reverse=True)
-
         parent_total = 0
-        for child, value in sorted_children:
+        
+        for child, value in child_list:
             outer_labels.append(child)
             outer_labels_count.append(value)
             inner_outer_links.append(parent)
