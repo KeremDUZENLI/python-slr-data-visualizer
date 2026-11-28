@@ -142,6 +142,41 @@ COLORS = {
         "Level 3": "#F57C00",
         "Level 4": "#D32F2F",
     },
+    "chosen_dimension": {
+        "Lumion": "#F57C00",
+        "Unity": "#1976D2",
+        "Panorama": "#7F8C8D",
+        "Interactive": "#2C3E50",
+        "Standard": "#455A64",
+        "Layered": "#388E3C",
+        "Mobile": "#1976D2",
+        "PC": "#455A64",
+        "HMD": "#C2185B",
+        "Panorama HMD": "#C2185B",
+        "Interactive PC": "#455A64",
+    },
+    "fixed_device": {
+        "HMD": "#C2185B",
+        "Mobile": "#1976D2",
+        "PC": "#455A64",
+    },  
+    "rank_label": {
+        "1st (Best)": "#388E3C",
+        "2nd (Mid)": "#E6CF00",
+        "3rd (Worst)": "#D32F2F",
+    },
+    "construct": {
+        "Presence": "#C2185B",
+        "Visual Fidelity": "#F57C00",
+        "Usability": "#1976D2",
+        "Spatial Cognition": "#388E3C",
+        "Visual Comfort": "#673AB7",
+        "Overall Preference": "#2C3E50",
+    },
+    "gender": {
+        "male": "#1976D2",
+        "female": "#C2185B",
+    },
 }
 
 

@@ -94,6 +94,11 @@ If you prefer pure coding, you can generate charts directly using the pre-config
 3. Run your selected script:
 
 ```bash
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+```bash
 python -m xamples.chart_NAME
 ```
 

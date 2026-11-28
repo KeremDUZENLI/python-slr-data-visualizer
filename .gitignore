@@ -164,7 +164,11 @@ __marimo__/
 # Others
 data/dataset_new.csv
 data/dataset_r1.csv
+data/zelemer
 figure/*
 export
 xamples_new
+xamples_p3
+xamples_p4
+xamples_p5
 xamples_r1
