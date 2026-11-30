@@ -177,6 +177,27 @@ COLORS = {
         "male": "#1976D2",
         "female": "#C2185B",
     },
+    "is_straight_liner": {
+        "No": "#1976D2",
+        "Yes": "#F57C00",
+    },
+    "wave": {
+        "Wave 1": "#455A64",
+        "Wave 2": "#1976D2",
+    },
+    "factor_tested": {
+        "Rendering Engine": "#F57C00",
+        "Display Device": "#C2185B",
+        "Immersion vs Agency": "#673AB7",
+        "Spatial Agency": "#2C3E50",
+        "Paradata Layering": "#388E3C",
+    },
+    "fixed_device": {
+        "HMD": "#C2185B",
+        "Mobile": "#1976D2",
+        "PC": "#455A64",
+        "Cross-Device": "#7F8C8D",
+    },
 }
 
 
