@@ -51,6 +51,7 @@ def draw_plot_graphviz(name, position, splines, nodesep, ranksep):
     dot = graphviz.Digraph(
         filename=name,
         directory="figure",
+        format="png",
     )
 
     dot.attr(
@@ -58,6 +59,7 @@ def draw_plot_graphviz(name, position, splines, nodesep, ranksep):
         splines=splines,
         nodesep=nodesep,
         ranksep=ranksep,
+        dpi=str(300),
     )
     return dot
 

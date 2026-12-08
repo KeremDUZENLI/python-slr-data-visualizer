@@ -155,11 +155,6 @@ COLORS = {
         "Panorama HMD": "#C2185B",
         "Interactive PC": "#455A64",
     },
-    "fixed_device": {
-        "HMD": "#C2185B",
-        "Mobile": "#1976D2",
-        "PC": "#455A64",
-    },  
     "rank_label": {
         "1st (Best)": "#388E3C",
         "2nd (Mid)": "#E6CF00",
@@ -181,10 +176,6 @@ COLORS = {
         "No": "#1976D2",
         "Yes": "#F57C00",
     },
-    "wave": {
-        "Wave 1": "#455A64",
-        "Wave 2": "#1976D2",
-    },
     "factor_tested": {
         "Rendering Engine": "#F57C00",
         "Display Device": "#C2185B",
@@ -197,6 +188,14 @@ COLORS = {
         "Mobile": "#1976D2",
         "PC": "#455A64",
         "Cross-Device": "#7F8C8D",
+    },
+    "vr_exposure": {
+        "Naive": "#D32F2F",
+        "Exposed": "#1976D2",
+    },
+    "wave": {
+        "Wave 1": "#455A64",
+        "Wave 2": "#1976D2",
     },
 }
 

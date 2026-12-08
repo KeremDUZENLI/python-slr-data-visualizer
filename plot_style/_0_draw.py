@@ -31,7 +31,7 @@ def draw_bar_1D(
         ax.set_xticklabels(
             coloring_values,
             rotation=labels_spec.get("rotation", 0),
-            ha="right",
+            ha="center",
         )
         ax.set_xlabel(labels_spec.get("x_label", ""))
         ax.set_ylabel(labels_spec.get("y_label", ""))
@@ -102,7 +102,7 @@ def draw_bar_2D(
         ax.set_xticklabels(
             x_uniques_list,
             rotation=labels_spec.get("rotation", 0),
-            ha="right",
+            ha="center",
         )
         ax.set_xlabel(labels_spec.get("x_label", ""))
         ax.set_ylabel(labels_spec.get("y_label", ""))
@@ -195,7 +195,7 @@ def draw_stacked(
         ax.set_xticklabels(
             x_uniques_list,
             rotation=labels_spec.get("rotation", 0),
-            ha="right",
+            ha="center",
         )
         ax.set_xlabel(labels_spec.get("x_label", ""))
         ax.set_ylabel(labels_spec.get("y_label", ""))
@@ -226,7 +226,7 @@ def draw_stacked(
         ax.set_xticklabels(
             x_uniques_list,
             rotation=labels_spec.get("rotation", 0),
-            ha="right",
+            ha="center",
         )
         ax.set_xlabel(labels_spec.get("x_label", ""))
         ax.set_ylabel(labels_spec.get("y_label", ""))
@@ -412,7 +412,7 @@ def draw_heatmap(
     ax.set_xticklabels(
         x_uniques_list,
         rotation=labels_spec.get("rotation", 0),
-        ha="right",
+        ha="center",
     )
     ax.set_yticklabels(z_uniques_list)
     ax.set_xlabel(labels_spec.get("x_label", ""))
@@ -495,7 +495,7 @@ def draw_scatter(
     ax.set_xticklabels(
         x_uniques_list,
         rotation=labels_spec.get("rotation", 0),
-        ha="right",
+        ha="center",
     )
     ax.set_yticklabels(z_uniques_list)
     ax.set_xlabel(labels_spec.get("x_label", ""))
